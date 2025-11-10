@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1084925483913",
+    "project_id": "btap-attendance",
+    "storage_bucket": "btap-attendance.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084925483913:android:8e4662e0922aaccd7b9f58",
+        "android_client_info": {
+          "package_name": "com.attendance.att_blue"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSMe86e1eWXbe5KGrzBQhAS-0P84Qlr2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
